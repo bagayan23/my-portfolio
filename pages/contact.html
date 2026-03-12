@@ -101,9 +101,20 @@
     
     <div class="map-section">
         <h2 class="sub-title">Find Me Here</h2>
-        <div class="map-placeholder">
-            <p><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:0.35em"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Interactive Map Placeholder</p>
-            <p class="map-note">Replace this with Google Maps embed or Mapbox integration</p>
+        <div style="border-radius:12px;overflow:hidden;border:2px solid #ff6600;box-shadow:0 4px 24px rgba(255,102,0,0.15);">
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=121.0133%2C14.6633%2C121.0533%2C14.7033&layer=mapnik&marker=14.6833%2C121.0333"
+                width="100%"
+                height="400"
+                style="border:none;display:block;"
+                allowfullscreen
+                loading="lazy"
+                title="My Location - Tandang Sora, Quezon City">
+            </iframe>
         </div>
+        <p style="text-align:center;margin-top:0.6rem;color:#aaa;font-size:0.85rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ff6600" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:middle;margin-right:0.3em"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Tandang Sora, Quezon City, Philippines
+        </p>
     </div>
 </div>

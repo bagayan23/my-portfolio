@@ -264,10 +264,10 @@ function openProjectModal(btn) {
         .map(a => ({ icon: a.querySelector('.link-icon')?.textContent || '', label: a.textContent.trim(), href: a.href }));
 
     modalBody.innerHTML = `
-        <div style="position:relative;height:260px;border-radius:12px;overflow:hidden;margin-bottom:1.5rem;">
+        <div style="margin-top:2rem;border-radius:12px;overflow:hidden;margin-bottom:1.5rem;max-height:60vh;display:flex;align-items:center;justify-content:center;background:#111;">
             ${imgSrc
-                ? `<img src="${imgSrc}" alt="${imgAlt}" style="width:100%;height:100%;object-fit:cover;">`
-                : `<div class="project-image ${gradientClass}" style="height:100%;"></div>`
+                ? `<img src="${imgSrc}" alt="${imgAlt}" style="width:100%;height:100%;max-height:60vh;object-fit:contain;display:block;">`
+                : `<div class="project-image ${gradientClass}" style="height:240px;width:100%;"></div>`
             }
         </div>
         <h2 style="color:var(--primary-color);margin-bottom:0.8rem;font-size:1.6rem;">${title}</h2>
